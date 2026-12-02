@@ -1,6 +1,6 @@
 **A lire**
 
-Vous trouverez dans ce dossier les fichiers de données permettant de recalculer l'évolution du salaire des enseignants depuis 1963 Le fichier indices_1963-2024.xlsx contient l'évolution mois par mois depuis décembre 1962 des indicateurs suivants:
+Vous trouverez dans ce dossier les fichiers de données permettant de recalculer l'évolution du salaire des enseignants depuis 1963 Le fichier osef-indices_remuneration-1963-2026.xlsx contient l'évolution mois par mois depuis décembre 1962 des indicateurs suivants:
 
 -   Valeur de l'indice des prix à la consommation annuel (depuis 1962) et mensuel (depuis 1990) : *ipc_mensuel et ipc_annuel*
 
